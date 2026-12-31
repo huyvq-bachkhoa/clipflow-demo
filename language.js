@@ -12,7 +12,7 @@ const translate = (() => {
     "Hỏi đáp": "FAQ",
     "Tải về": "Download",
     "Trình đơn": "Menu",
-    "ClipFlow 3.0.7 cho macOS": "ClipFlow 3.0.7 for macOS",
+    "ClipFlow 4.0.0 cho macOS": "ClipFlow 4.0.0 for macOS",
     "Sao chép một lần.": "Copy once.",
     "Dán lại tùy thích.": "Paste anytime.",
     "ClipFlow giữ lại văn bản, hình ảnh và liên kết bạn đã chép.":
@@ -152,10 +152,10 @@ const translate = (() => {
       "Set limits on item count, storage and retention time. Export a password-protected",
     "có mật khẩu để chuyển lịch sử, ảnh, ghim và bộ sưu tập. Bản sao này không chứa nội dung Vault, khóa API hoặc mô hình AI.":
       "file to transfer history, images, pins and collections. Backups exclude Vault contents, API keys and AI models.",
-    "Đang phát triển · Chọn nhiều thẻ, khóa bảng và MCP":
-      "In development · Multiple selection, panel lock and MCP",
-    "Các tính năng này nằm trong mã nguồn mới, chưa có trong bản tải 3.0.7. Chọn nhiều thẻ để sao chép, dán hoặc kéo cùng lúc trong Quick Paste và Touch Notch. Khóa bảng bằng mật khẩu hoặc Touch ID để hạn chế truy cập qua giao diện, dữ liệu vẫn lưu ở dạng thông thường.":
-      "These features are in the latest source code and are unavailable in the 3.0.7 download. Select several cards to copy, paste or drag together in Quick Paste and Touch Notch. Lock the panel with a password or Touch ID to restrict access through the interface. The underlying data remains unencrypted.",
+    "Mới trong 4.0.0 · Chọn nhiều thẻ, khóa bảng và MCP":
+      "New in 4.0.0 · Multiple selection, collection locks and MCP",
+    "Chọn nhiều thẻ để sao chép, dán hoặc kéo cùng lúc trong Quick Paste và Touch Notch. Khóa bảng bằng mật khẩu hoặc Touch ID để hạn chế truy cập qua giao diện, dữ liệu vẫn lưu ở dạng thông thường.":
+      "Select several cards to copy, paste or drag together in Quick Paste and Touch Notch. Lock the panel with a password or Touch ID to restrict access through the interface. The underlying data remains unencrypted.",
     "MCP cho phép công cụ như Codex và Cursor tìm văn bản clipboard qua kết nối cục bộ chỉ đọc. Tính năng mặc định tắt. Công cụ kết nối có thể chuyển kết quả đến nhà cung cấp AI.":
       "MCP lets tools like Codex and Cursor search clipboard text over a local, read-only connection. It’s off by default. Connected tools may send results to their AI provider.",
     "Dán nhanh với": "Paste with",
